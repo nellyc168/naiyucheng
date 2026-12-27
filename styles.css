@@ -38,7 +38,7 @@ h2{font-size:clamp(2.2rem,3.7vw,3.25rem);letter-spacing:-.045em;margin-bottom:0;
 .section-heading .eyebrow,.about-copy .eyebrow,.cv-section .eyebrow,.contact-main .eyebrow{margin-bottom:10px}
 .featured-project{display:grid;grid-template-columns:1fr 1.12fr;border-radius:9px;overflow:hidden;border:1px solid #d4d9cb;background:#e6ebe1;min-height:330px}
 .feature-visual{min-height:320px;position:relative;overflow:hidden;background:#c0ccba;display:flex;align-items:center;justify-content:center}
-.feature-visual.has-image{background-size:cover;background-position:center}.feature-visual.has-image .feature-fallback{display:none}
+.feature-visual.has-image{background-color:#f8efdf;background-size:contain;background-position:center;background-repeat:no-repeat}.feature-visual.has-image .feature-fallback{display:none}
 .feature-fallback{inset:0;position:absolute;background:linear-gradient(130deg,#cdd8c7,#98ac96);display:flex;align-items:center;justify-content:center}
 .feature-fallback .window{width:65%;height:63%;background:#f3f4e9;border:1px solid #a3b0a2;border-radius:12px;transform:rotate(-7deg);padding:15px 20px;box-shadow:0 18px 35px #2c493b35;}
 .window>span{display:inline-block;width:7px;height:7px;border-radius:50%;background:#91a68e;margin-right:4px}
